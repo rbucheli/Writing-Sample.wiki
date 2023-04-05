@@ -6,6 +6,7 @@ Welcome to the Writing-Sample wiki!
 
 | col1 | col2| col3 |
 --- | --- | ---
+| coltext 1 | coltext 2 | coltext3 |
 
 Tables in the wiki:
 
