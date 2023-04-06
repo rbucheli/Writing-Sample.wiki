@@ -1,8 +1,15 @@
 Welcome to the Writing-Sample wiki!
 
+# Table of Contents
+1. [About](#Here's-a-heading)
+2. [Content](#and-a-longer-title-for-a-place-to-link-to)
+ 
+
 # Here's a heading
 
 ## Here's the second
+
+### And a longer title for a place to link to
 
 | col1 | col2| col3 |
 --- | --- | ---
