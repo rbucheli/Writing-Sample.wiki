@@ -27,3 +27,10 @@ Tables in the wiki:
 
 Contact me via email:
 [rodrigo.bucheli@gmail.com](mailto:rodrigo.bucheli@gmail.com)
+
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk"> 
+		<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
